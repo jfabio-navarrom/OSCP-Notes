@@ -44,6 +44,7 @@ Cadenas completas resueltas paso a paso, con el *por qué* de cada decisión y l
 | [hutch](writeups/hutch-laps-writeup.md) | LDAP anon → pass en `description` → LAPS read (`ms-Mcs-AdmPwd`) → admin del DC |
 | [astronaut-grav](writeups/astronaut-grav-writeup.md) | Grav CMS CVE-2021-21425 (YAML write) → RCE → SUID php → root (Linux) |
 | [internal-server2008](writeups/internal-server2008-writeup.md) | SMB → MS09-050 (CVE-2009-3103) → SYSTEM (standalone, no dominio) |
+| [kevin](writeups/kevin-writeup.md) | HP Power Manager (puerto 80) → BOF CVE-2009-2685 → SYSTEM directo (standalone, no dominio) |
 | [kali-python-viejo-uv](writeups/kali-python-viejo-uv.md) | Correr PoC con Python viejo en Kali rolling usando `uv` |
 
 ## Flujo rápido
